@@ -41,7 +41,7 @@ This page presents length and age data, maturity data, and an overview of availa
 
 `r roi` is a large region that encompasses a significant portion of scientific survey and commercial fishing activity in British Columbia.
 However, it should be noted that by subsetting and reducing data inputs relative to the coastwide report, there will be more blank panels and some species pages will have no information to be shown.
-With smaller regions of interest, the uncertainty associated with the survey indices and commercial CPUE would increase.
+With smaller regions of interest, the uncertainty associated with the survey indices and commercial CPUE often increases.
 
 To focus this report on `r roi`, we have made the following changes relative to the coastwide report:
 

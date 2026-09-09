@@ -1,6 +1,6 @@
 ---
 title: |
-  "A data synopsis for Haida Gwaii Groundfish: 2025"
+  "A data synopsis for Haida Gwaii Groundfish: 2025 data"
 french_title: "Une synthèse des données pour les poissons de fond du Haida Gwaii: 2025"
 year: 2026
 report_number: 000
