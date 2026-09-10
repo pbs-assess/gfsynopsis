@@ -31,8 +31,8 @@ report_DOI: "DOI-HERE"
 output:
  csasdowntex::techreport_pdf:
    french: false
-   copy_sty: false
-   line_nums: false
+   copy_sty: true
+   line_nums: true
    line_nums_mod: 1
    lot_lof: false
    draft_watermark: false
