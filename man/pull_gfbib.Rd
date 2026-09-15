@@ -4,8 +4,11 @@
 \alias{pull_gfbib}
 \title{Download References from gfbib}
 \usage{
-pull_gfbib(path = "report/tech-report/bib/spp-refs.bib", rm_url = TRUE,
-  french = FALSE)
+pull_gfbib(
+  path = "report/tech-report/bib/spp-refs.bib",
+  rm_url = TRUE,
+  french = FALSE
+)
 }
 \arguments{
 \item{path}{A string specifying path where the BibTeX file should be saved.
