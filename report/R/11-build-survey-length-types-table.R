@@ -4,8 +4,10 @@ library(dplyr)
 library(purrr)
 
 data_cache <- here::here("report", "data-cache-2026-07")
-output_file <- here::here(
-  "report", "tech-report-main", "survey-length-types.tex"
+output_files <- here::here(
+  "report",
+  c("tech-report-main", "tech-report-haida"),
+  "survey-length-types.tex"
 )
 
 # report_length_surveys <- c(
@@ -71,4 +73,4 @@ latex_table <- knitr::kable(
   label = "survey-length-types"
 )
 
-writeLines(latex_table, output_file)
+walk(output_files, \(f) writeLines(latex_table, f))
