@@ -3,14 +3,14 @@ title: |
   "A data synopsis for British Columbia groundfish: 2025 data update"
 french_title: "Une synthèse des données pour les poissons de fond de la Colombie-Britannique : mise à jour des données de 2025"
 year: 2026
-report_number: 3718
+report_number: 3835
 author: |
   Sean C. Anderson and
   Jillian C. Dunic
-author_list: "Anderson, S.C. and Dunic, J.C."
+author_list: "Anderson, S.C., Dunic, J.C."
 region: Pacific Region
 french_region: Région du Pacifique
-isbn: "978-0-660-78637-7"
+isbn: "978-1-100-01425-8"
 address: |
   Pacific Biological Station\
   Fisheries and Oceans Canada, 3190 Hammond Bay Road\
@@ -27,8 +27,8 @@ abstract: |
 french_abstract: |
   La combinaison des données dépendant de la pêche, telles que les prises et l'effort de pêche, et des données de relevés indépendants de la pêche, comme les indices de biomasse et la composition par âge, constitue le pilier de la plupart des évaluations de stocks halieutiques. De grandes quantités de ces données sont recueillies pour les poissons de fond de la Colombie-Britannique. Cependant, la Section des poissons de fond du Pacifique de Pêches et Océans Canada n'a pas la capacité d'effectuer des évaluations formelles annuelles pour la majorité des stocks, et par conséquent, une grande partie de ces données ne fait pas l'objet d'un résumé présentant l'ensemble des fonds de données disponibles. Ici, nous mettons à jour un rapport reproductible qui donne un aperçu des tendances démographiques et de pêche, des profils de croissance et de maturité, ainsi que de la disponibilité des données, pour 124 espèces de poissons, principalement axées sur les poissons de fond, mais incluant également d'autres espèces d'intérêt pour la gestion. Cette mise à jour inclut les données jusqu'en 2025.
 
-citation_french: "Anderson, S.C. et Dunic, J.C. 2026. Une synthèse des données pour les poissons de fond de la Colombie-Britannique : mise à jour des données de 2025. Rapp. tech. can. sci. halieut. aquat. 0: viii + 275 p."
-report_DOI: "10.60825/TODO"
+citation_french: "Anderson, S.C., Dunic, J.C. 2026. A data synopsis for British Columbia groundfish: 2025 data update. Can. Tech. Rep. Fish. Aquat. Sci. 3835: viii + 279 p. https://doi.org/10.60825/hs28-4z25"
+report_DOI: "10.60825/hs28-4z25"
 output:
  csasdowntex::techreport_pdf:
    french: false

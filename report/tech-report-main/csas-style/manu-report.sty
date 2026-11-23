@@ -202,7 +202,7 @@
 % \tikzstyle{line} = [draw, -{Latex[length=2mm, width=1.5mm]}, thick]
 
 % Ensure auto-generated sections are uppercase
-\addto\captionsenglish{\renewcommand{\contentsname}{CONTENTS}}
+\addto\captionsenglish{\renewcommand{\contentsname}{TABLE OF CONTENTS}}
 \addto\captionsenglish{\renewcommand{\refname}{REFERENCES}}
 \addto\captionsenglish{\renewcommand{\indexname}{INDEX}}
 \addto\captionsenglish{\renewcommand{\appendixname}{APPENDIX}}
@@ -255,6 +255,7 @@
 \newcommand{\trCitation}{
 \begin{hangparas}{1em}{1}
 \trAuthsBack{} \trYear{}. \trTitle{}. Can. Manu. Rep. Fish. Aquat. Sci. \trReportNum{}: \pageref{TRlastRoman}{}\,+\,\pageref{LastPage}{}\,p.
+\link{https://doi.org/\trDOI}{https://doi.org/\trDOI}
 \end{hangparas}}
 
 %%%%% Frontmatter %%%%%
@@ -290,7 +291,7 @@ Fisheries and Aquatic Sciences \trReportNum{}
 \vfill
 \trYear{}
 \vfill
-\textnormal{\MakeTextUppercase{\trTitle{}}}
+\textnormal{\trTitle{}}
 \vfill
 by
 \vfill
@@ -303,8 +304,10 @@ by
 % Fourth page: Colophon
 \vspace*{\fill}
 \begin{center}
-\copyright{} His Majesty the King in Right of Canada, as represented by the Minister of the\\ Department of Fisheries and Oceans, \trYear{}\\
-Cat. No. Fs97-4/\trReportNum{}E-PDF \quad ISBN \trISBN{} \quad ISSN 1488-5387
+\copyright{} His Majesty the King in Right of Canada, as represented by the Minister \\of the Department of Fisheries and Oceans, \trYear{}\\
+This work is licensed under the \link{https://open.canada.ca/en/open-government-licence-canada}{Open Government Licence}\\
+Cat. No. Fs 97-4/\trReportNum{}E-PDF \quad ISBN \trISBN{} \quad ISSN 1488-5387\\
+\link{https://doi.org/\trDOI}{https://doi.org/\trDOI}
 \end{center}
 \par
 \bigskip
@@ -319,6 +322,7 @@ Correct citation for this publication:
 \pdfbookmark[1]{\contentsname}{toc}
 
 % Table of contents page
+\addcontentsline{toc}{section}{TABLE OF CONTENTS}
 \tableofcontents\clearpage
 
 % Lists of figures and tables (optional)
@@ -331,7 +335,7 @@ Correct citation for this publication:
 \trAbstract{}
 \clearpage
 \section*{R\'{E}SUM\'{E}}\addcontentsline{toc}{section}{R\'{E}SUM\'{E}}
-\trCitation{}
+\trCitationFrench{} \newline
 \bigskip
 \trResume{}
 \label{TRlastRoman}

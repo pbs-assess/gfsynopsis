@@ -33,6 +33,7 @@
 \RequirePackage{calc}  % Text length calculations
 % \RequirePackage[authoryear]{natbib}  % Citations
 \RequirePackage{hyperref}  % Better cross references
+\urlstyle{same} % URLs in the surrounding font, not typewriter
 \RequirePackage{letltxmacro}  % Enable/disable footnotes
 \RequirePackage{pdfpages}  % Include PDF documents
 \RequirePackage[T1]{fontenc}  % Allow french characters (Resume)
@@ -188,7 +189,7 @@
 
 % ADDED 2023-11-17
 % https://tex.stackexchange.com/questions/436063/spacing-between-number-and-text-in-toc
-\usepackage{tocloft}
+\usepackage[titles]{tocloft} % [titles]: keep standard (centred) TOC heading
 \advance\cftsecnumwidth 0.5em\relax
 \advance\cftsubsecindent 0.5em\relax
 \advance\cftsubsecnumwidth 0.5em\relax
@@ -249,7 +250,7 @@
 % \tikzstyle{line} = [draw, -{Latex[length=2mm, width=1.5mm]}, thick]
 
 % Ensure auto-generated sections are uppercase
-\addto\captionsenglish{\renewcommand{\contentsname}{CONTENTS}}
+\addto\captionsenglish{\renewcommand{\contentsname}{TABLE OF CONTENTS}}
 \addto\captionsenglish{\renewcommand{\refname}{REFERENCES}}
 \addto\captionsenglish{\renewcommand{\indexname}{INDEX}}
 \addto\captionsenglish{\renewcommand{\appendixname}{APPENDIX}}
@@ -410,7 +411,7 @@ Fisheries and Aquatic Sciences \trReportNum{}
 \vfill
 \trYear{}
 \vfill
-\textnormal{\MakeTextUppercase{\trTitle{}}}
+\textnormal{\trTitle{}}
 \vfill
 by
 \vfill
@@ -424,7 +425,8 @@ by
 \vspace*{\fill}
 \begin{center}
 \copyright{} His Majesty the King in Right of Canada, as represented by the Minister \\of the Department of Fisheries and Oceans, \trYear{}\\
-Cat. No. Fs97-6/\trReportNum{}E-PDF \quad ISBN \trISBN{} \quad ISSN 1488-5379\\
+This work is licensed under the \link{https://open.canada.ca/en/open-government-licence-canada}{Open Government Licence}\\
+Cat. No. Fs 97-6/\trReportNum{}E-PDF \quad ISBN \trISBN{} \quad ISSN 1488-5379\\
 \link{https://doi.org/\trDOI}{https://doi.org/\trDOI}
 \end{center}
 \par
@@ -440,6 +442,7 @@ Correct citation for this publication:
 \pdfbookmark[1]{\contentsname}{toc}
 
 % Table of contents page
+\addcontentsline{toc}{section}{TABLE OF CONTENTS}
 \tableofcontents\clearpage
 
 % Lists of figures and tables (optional)
@@ -452,7 +455,11 @@ Correct citation for this publication:
 \trAbstract{}
 \clearpage
 \section*{R\'{E}SUM\'{E}}\addcontentsline{toc}{section}{R\'{E}SUM\'{E}}
-\trCitationFrench{} \newline
+
+\begin{hangparas}{1em}{1}
+\trCitationFrench{}
+\end{hangparas}
+
 \bigskip
 \trResume{}
 \label{TRlastRoman}
@@ -496,7 +503,6 @@ Correct citation for this publication:
   \setlength{\itemsep}{#2\baselineskip}}}
  {\end{list}}
 \usepackage{calc}
-% \usepackage{draftwatermark}
 \newcommand{\CSLBlock}[1]{\hfill\break#1\hfill\break}
 \newcommand{\CSLLeftMargin}[1]{\parbox[t]{\csllabelwidth}{\strut#1\strut}}
 \newcommand{\CSLRightInline}[1]{\parbox[t]{\linewidth - \csllabelwidth}{\strut#1\strut}}
