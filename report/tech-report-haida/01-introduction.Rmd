@@ -12,20 +12,21 @@ However, formal stock assessments are not conducted on an annual basis for most 
 To address this, DFO began publishing an annual coastwide groundfish data synopsis report [@anderson2019synopsis; @anderson2020fisheries; @synopsis2022data; @synopsis2023data; @synopsis2024data]. The report provides more frequent coastwide updates to long-term and recent population and fishing trends, as well as data availability, for all major BC groundfish species of commercial and conservation interest.
 
 As we enter a new era of co-management under an ever-growing number of co-governance agreements between Canada and First Nations in British Columbia, access to and a common understanding of these data serve as a key pillar for developing trust between the parties.
-A recurring theme heard amongst members of the Collaborative Science for Reconciliation Section in DFO Science when co-developing priorities with First Nations partners has been the desire for those groups to have a better understanding of the data held by DFO and for the data to be available in a timely manner. Additionally, DFO's cycles of stock assessment and management may not align with co-management cycles, creating a need for more frequent updates.
-Many stocks are currently considered coastwide and managed on very large scales, with similarly large-scale conservation objectives and harvest rates.
+A recurring theme encountered by DFO Science's Collaborative Science for Reconciliation Section when co-developing priorities with First Nations partners is the desire for a better understanding of, and more timely access to, DFO-held data.
+Additionally, DFO's cycles of stock assessment and management may not align with co-management cycles, creating a need for more frequent updates.
+Many stocks are currently considered coastwide and managed on very large scales, with similarly large-scale conservation objectives and harvest control rules.
 These large scales do not take into account the potential for localized depletions that can be consequential for Community-Based or Food, Social, and Ceremonial fisheries.
 
 To address this mismatch and better facilitate the sharing of information between DFO and First Nations partners at spatial scales relevant to co-governance discussions and place-based management, this report adapts the original coastwide groundfish data synopsis report to `r roi`.
-It was developed by the Pacific Groundfish and the Collaborative Science for Reconciliation Sections in DFO Science, with support from the Haida Joint Halibut and Groundfish Technical Committee.
+It was developed by the Pacific Groundfish and Collaborative Science for Reconciliation Sections in DFO Science, with support from the Haida Joint Halibut and Groundfish Technical Committee.
 The groundfish data synopsis report generation is automated---pulling data from databases, fitting models, generating visualizations, and stitching the document together to facilitate rapid publication, reproducibility, and transparency.
-This adaptation uses the same automated report format and standardized layout, and was designed to be applied to different regions of interest.
+This adaptation uses the same automated report format and standardized layout, and was designed with the capacity to be applied to different regions of interest.
 
 The goals of the coastwide groundfish synopsis report are to
 (1) facilitate regular review by groundfish scientists and managers of trends in survey indices and stock composition across all species to provide information for discussion on assessment priorities;
 (2) generate standardized datasets, biological model fits, and visualizations that will help assessment scientists develop operating models and select candidate management procedures for groundfish stocks; and
 (3) increase data transparency between DFO, the fishing industry, First Nations, non-governmental organizations, and the general public.
-In this regional adaptation, an additional goal is to present this information at finer spatial scales more relevant to co-governance discussions and place-based management in `r roi`.
+In this regional adaptation, an additional goal is to present this information at finer spatial scales more relevant to co-governance discussions and place-based resource management in `r roi`.
 
 # Report structure {#sec:report-structure}
 
@@ -40,7 +41,7 @@ The second page focuses on biological samples from both fishery dependent and in
 This page presents length and age data, maturity data, and an overview of available numbers of sampled fish per year across all survey and commercial samples.
 
 `r roi` is a large region that encompasses a significant portion of scientific survey and commercial fishing activity in British Columbia.
-However, it should be noted that by subsetting and reducing data inputs relative to the coastwide report, there will be more blank panels and some species pages will have no information to be shown.
+However, it should be noted that subsetting and reducing data inputs relative to the coastwide report results in more blank panels and some species pages contain no information.
 With smaller regions of interest, the uncertainty associated with the survey indices and commercial CPUE often increases.
 
 To focus this report on `r roi`, we have made the following changes relative to the coastwide report:
@@ -52,7 +53,7 @@ The individual surveys included in this report are: three Synoptic Bottom Trawl 
 We also use spatiotemporal models to "stitch" together data from multiple surveys of the same type (e.g., all Synoptic Bottom Trawl surveys, or all HBLL OUT surveys) to produce coastwide indices.
 Using these models, we calculate and present the indices restricted to `r roi`.
 We exclude the design-based indices for surveys that are not fully contained within `r roi` because the stratified random sampling method was designed to represent each individual survey region as a whole.
-Subsetting these indices to the smaller spatial area could introduce bias as the original sampling design was done to estimate a design-based index within each survey.
+Subsetting these indices to the smaller spatial area could introduce bias as the original sampling design was developed to estimate a design-based index within each survey.
 Therefore, in this report, the design-based indices are presented only for SYN WCHG.
 
 **Commercial catch**
