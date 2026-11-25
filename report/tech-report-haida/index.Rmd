@@ -6,7 +6,7 @@ year: 2026
 report_number: 000
 author: |
   Jillian C. Dunic and Daniel L. Curtis and Sean C. Anderson
-author_list: "Dunic, J.C. and Curtis, D.L. and Anderson, S.C."
+author_list: "Dunic, J.C., Curtis, D.L., Anderson, S.C."
 region: Pacific Region
 french_region: Région du Pacifique
 isbn: "ISBN GOES HERE"
@@ -26,12 +26,12 @@ abstract: |
 french_abstract: |
   La combinaison des données dépendant de la pêche, telles que les prises et l'effort de pêche, et des données de relevés indépendants de la pêche, comme les indices de biomasse et la composition par âge, constitue le pilier de la plupart des évaluations de stocks halieutiques. De grandes quantités de ces données sont recueillies pour les poissons de fond de la Colombie-Britannique. Cependant, la Section des poissons de fond du Pacifique de Pêches et Océans Canada n'a pas la capacité d'effectuer des évaluations formelles annuelles pour la majorité des stocks. Afin de faciliter des mises à jour en temps opportun, nous produisons un rapport annuel reproductible offrant un aperçu des tendances démographiques et de pêche, des profils de croissance et de maturité, ainsi que de la disponibilité des données, pour 124 espèces de poissons, principalement axé sur les poissons de fond, mais aussi sur d'autres espèces d'intérêt pour la gestion. Ces rapports présentent les données disponibles à de grandes échelles spatiales — l'ensemble de la côte, la région de relevé, ou les zones de la Commission des pêches maritimes du Pacifique. À mesure que le MPO conclut un nombre croissant d'ententes de cogouvernance avec des partenaires des Premières Nations, il est important d'avoir une compréhension commune des données disponibles à l'échelle de gestion du MPO ainsi qu'à des échelles plus fines pertinentes pour l'intendance des ressources sur le territoire d'une Nation. Cette version du rapport est une adaptation régionale du rapport de synthèse pour l'ensemble de la côte, résumant les données pour le territoire Haïda jusqu'en 2025.
 
-citation_french: "FRENCH CITATION WILL GO HERE"
+citation_french: "Dunic, J.C., Curtis, D.L., Anderson, S.C. 2026. A data synopsis for Haida Gwaii Groundfish: 2025 data. Can. Tech. Rep. Fish. Aquat. Sci. NNNN: x + N p. https://doi.org/10.60825/XXXX"
 report_DOI: "DOI-HERE"
 output:
  csasdowntex::techreport_pdf:
    french: false
-   copy_sty: true
+   copy_sty: false
    line_nums: true
    line_nums_mod: 1
    lot_lof: false
