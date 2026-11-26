@@ -10,7 +10,7 @@ ext <- "png" # pdf vs. png figs; png for CSAS and smaller file sizes
 example_spp <- c("petrale sole", "pacific cod") # species used as example in the report
 optimize_png <- TRUE # optimize the figures at the end? Need optipng installed.
 parallel_processing <- TRUE
-cores <- floor(future::availableCores() / 2)
+cores <- floor(parallelly::availableCores() / 2)
 french <- FALSE
 final_year_comm <- 2025 # final commercial CPUE year
 

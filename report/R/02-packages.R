@@ -19,7 +19,7 @@ wd <- getwd()
 if (!grepl("gfsynopsis", wd)) stop("Working directory wrong? Should be this repo main folder.")
 
 is_hake_server <- function() {
-  future::availableCores() > 50L
+  parallelly::availableCores() > 50L
 }
 if (is_hake_server()) {
   cores <- 78L*0.5
