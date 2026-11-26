@@ -1054,7 +1054,7 @@ make_pages <- function(
       )
     if (is.data.frame(cpue_spatial_data) && nrow(cpue_spatial_data) > 0) {
       cpue_spatial_data <- cpue_spatial_data |>
-        gfdata::XY_to_sf(coords = c("x", "y"), crs_to = 4326) %>%
+        gfplot::XY_to_sf(coords = c("x", "y"), crs_to = 4326) %>%
         mutate(
           lon = sf::st_coordinates(.)[, "X"],
           lat = sf::st_coordinates(.)[, "Y"]
@@ -1113,7 +1113,7 @@ make_pages <- function(
         )
     if (is.data.frame(cpue_spatial_ll) && nrow(cpue_spatial_ll) > 0) {
         cpue_spatial_ll <- cpue_spatial_ll |>
-          gfdata::XY_to_sf(coords = c("x", "y"), crs_to = 4326) %>%
+          gfplot::XY_to_sf(coords = c("x", "y"), crs_to = 4326) %>%
           mutate(
             lon = sf::st_coordinates(.)[, "X"],
             lat = sf::st_coordinates(.)[, "Y"]
@@ -1402,7 +1402,7 @@ make_pages <- function(
   if (return_data) {
     if (sum(syn_fits$raw_dat$present) > 0) {
       syn_dat <- syn_fits$pred_dat |>
-        gfdata::XY_to_sf(crs_to = 4326) %>%
+        gfplot::XY_to_sf(crs_to = 4326) %>%
         mutate(
           lon = sf::st_coordinates(.)[, "X"],
           lat = sf::st_coordinates(.)[, "Y"]
@@ -1414,7 +1414,7 @@ make_pages <- function(
     }
     if (sum(hbll_fits$raw_dat$present) > 0) {
       hbll_dat <- hbll_fits$pred_dat |>
-        gfdata::XY_to_sf(crs_to = 4326) %>%
+        gfplot::XY_to_sf(crs_to = 4326) %>%
         mutate(
           lon = sf::st_coordinates(.)[, "X"],
           lat = sf::st_coordinates(.)[, "Y"]
