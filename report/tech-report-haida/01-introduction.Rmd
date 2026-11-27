@@ -18,7 +18,7 @@ Many stocks are currently considered coastwide and managed on very large scales,
 These large scales do not take into account the potential for localized depletions that can be consequential for Community-Based or Food, Social, and Ceremonial fisheries.
 
 To address this mismatch and better facilitate the sharing of information between DFO and First Nations partners at spatial scales relevant to co-governance discussions and place-based management, this report adapts the original coastwide groundfish data synopsis report to `r roi`.
-It was developed by the Pacific Groundfish and Collaborative Science for Reconciliation Sections in DFO Science, with support from the Haida Joint Halibut and Groundfish Technical Committee.
+It was developed by the Pacific Groundfish and Collaborative Science for Reconciliation Sections in DFO Science, with support from the Council of the Haida Nation (CHN) - DFO Joint Halibut and Groundfish Technical Committee.
 The groundfish data synopsis report generation is automated---pulling data from databases, fitting models, generating visualizations, and stitching the document together to facilitate rapid publication, reproducibility, and transparency.
 This adaptation uses the same automated report format and standardized layout, and was designed with the capacity to be applied to different regions of interest.
 
