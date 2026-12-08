@@ -1,6 +1,6 @@
 ## Overview
 
-This directory contains species-specific data exports from *A data synopsis for Haida Gwaii Groundfish: 2024*. Each Excel file contains standardized fisheries data for one species, with each worksheet containing data for a different figure or set of figures in the synopsis report.
+This directory contains species-specific data exports from *A data synopsis for Haida Gwaii Groundfish: 2025 data*. Each Excel file contains standardized fisheries data for one species, with each worksheet containing data for a different figure or set of figures in the synopsis report.
 
 ---
 

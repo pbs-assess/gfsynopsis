@@ -3,7 +3,7 @@ library(purrr)
 
 report_dir <- here::here("report/tech-report-haida")
 rds_dir <- file.path(report_dir, "data-export")
-out_dir <- file.path(report_dir, "data-export", "excel")
+out_dir <- file.path(report_dir, "data-export", "2025-haida-synopsis-data-excel")
 dir.create(out_dir, showWarnings = FALSE)
 
 f <- list.files(rds_dir, pattern = "\\.rds$", full.names = TRUE)
