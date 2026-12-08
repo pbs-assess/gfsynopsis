@@ -367,11 +367,16 @@ Order: Clupeiformes, Family: Clupeidae,
 Last Research Document: @johnson2026herring\
 Last Science Advisory Report: @dfo2023herringframework\
 Last Science Response: @dfo2026herringbc, @dfo2026herringsog, @dfo2026herringpr\
+\notesboxstart
 Note that only incidental Pacific Herring data from the groundfish databases are shown in this report. The latest cited CSAS reports should be consulted for details on Pacific Herring data and stock status.
+\notesboxend
+\begingroup
+\setlength{\textfloatsep}{0pt}
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/pacific-herring-1.png}
 \end{figure}
 \clearpage
+\endgroup
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/pacific-herring-2.png}
 \end{figure}
@@ -386,11 +391,16 @@ Note that only incidental Pacific Herring data from the groundfish databases are
 Order: Salmoniformes, Family: Salmonidae,
 [FishBase](http://www.fishbase.org/summary/Oncorhynchus-gorbuscha), 
 [WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=127182)\
-Only incidental Pacific salmon data from the groundfish databases are shown here; commercial catch is limited to incidental catch in groundfish fisheries. Consult the latest relevant CSAS reports for details on Pacific salmon data. For other salmon data, see the [Pacific Region commercial salmon fishery in-season catch estimates](https://open.canada.ca/data/dataset/7ac5fe02-308d-4fff-b805-80194f8ddeb4), [NuSEDS (New Salmon Escapement Database System)](https://open.canada.ca/data/en/dataset/c48669a3-045b-400d-b730-48aafe8c5ee6), and [Salmon Space](https://www.pac.dfo-mpo.gc.ca/science/smon-space-espace/index-eng.html). Salmon identification and catch counts in the groundfish data shown here are not representative for the period of September 2022 to February 2024; see [Lagasse et al. (2024)](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41221618.pdf).
+\notesboxstart
+Only incidental Pacific salmon records from groundfish databases are shown; commercial catch is limited to incidental catch in groundfish fisheries. Salmon identification and catch counts are not representative for Sept. 2022–Feb. 2024; see [Lagasse et al. (2024)](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41221618.pdf). Other salmon data: [Pacific Region commercial salmon in-season catch estimates](https://open.canada.ca/data/dataset/7ac5fe02-308d-4fff-b805-80194f8ddeb4), [NuSEDS (New Salmon Escapement Database System)](https://open.canada.ca/data/en/dataset/c48669a3-045b-400d-b730-48aafe8c5ee6), [Salmon Space](https://www.pac.dfo-mpo.gc.ca/science/smon-space-espace/index-eng.html), and the [Pacific salmon outlook](https://www.pac.dfo-mpo.gc.ca/pacific-smon-pacifique/science/research-recherche/smon-outlook-perspective-eng.html).
+\notesboxend
+\begingroup
+\setlength{\textfloatsep}{0pt}
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/pink-salmon-1.png}
 \end{figure}
 \clearpage
+\endgroup
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/pink-salmon-2.png}
 \end{figure}
@@ -405,11 +415,16 @@ Only incidental Pacific salmon data from the groundfish databases are shown here
 Order: Salmoniformes, Family: Salmonidae,
 [FishBase](http://www.fishbase.org/summary/Oncorhynchus-keta), 
 [WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=127183)\
-Only incidental Pacific salmon data from the groundfish databases are shown here; commercial catch is limited to incidental catch in groundfish fisheries. Consult the latest relevant CSAS reports for details on Pacific salmon data. For other salmon data, see the [Pacific Region commercial salmon fishery in-season catch estimates](https://open.canada.ca/data/dataset/7ac5fe02-308d-4fff-b805-80194f8ddeb4), [NuSEDS (New Salmon Escapement Database System)](https://open.canada.ca/data/en/dataset/c48669a3-045b-400d-b730-48aafe8c5ee6), and [Salmon Space](https://www.pac.dfo-mpo.gc.ca/science/smon-space-espace/index-eng.html). Salmon identification and catch counts in the groundfish data shown here are not representative for the period of September 2022 to February 2024; see [Lagasse et al. (2024)](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41221618.pdf).
+\notesboxstart
+Only incidental Pacific salmon records from groundfish databases are shown; commercial catch is limited to incidental catch in groundfish fisheries. Salmon identification and catch counts are not representative for Sept. 2022–Feb. 2024; see [Lagasse et al. (2024)](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41221618.pdf). Other salmon data: [Pacific Region commercial salmon in-season catch estimates](https://open.canada.ca/data/dataset/7ac5fe02-308d-4fff-b805-80194f8ddeb4), [NuSEDS (New Salmon Escapement Database System)](https://open.canada.ca/data/en/dataset/c48669a3-045b-400d-b730-48aafe8c5ee6), [Salmon Space](https://www.pac.dfo-mpo.gc.ca/science/smon-space-espace/index-eng.html), and the [Pacific salmon outlook](https://www.pac.dfo-mpo.gc.ca/pacific-smon-pacifique/science/research-recherche/smon-outlook-perspective-eng.html).
+\notesboxend
+\begingroup
+\setlength{\textfloatsep}{0pt}
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/chum-salmon-1.png}
 \end{figure}
 \clearpage
+\endgroup
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/chum-salmon-2.png}
 \end{figure}
@@ -424,11 +439,16 @@ Only incidental Pacific salmon data from the groundfish databases are shown here
 Order: Salmoniformes, Family: Salmonidae,
 [FishBase](http://www.fishbase.org/summary/Oncorhynchus-kisutch), 
 [WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=127184)\
-Only incidental Pacific salmon data from the groundfish databases are shown here; commercial catch is limited to incidental catch in groundfish fisheries. Consult the latest relevant CSAS reports for details on Pacific salmon data. For other salmon data, see the [Pacific Region commercial salmon fishery in-season catch estimates](https://open.canada.ca/data/dataset/7ac5fe02-308d-4fff-b805-80194f8ddeb4), [NuSEDS (New Salmon Escapement Database System)](https://open.canada.ca/data/en/dataset/c48669a3-045b-400d-b730-48aafe8c5ee6), and [Salmon Space](https://www.pac.dfo-mpo.gc.ca/science/smon-space-espace/index-eng.html). Salmon identification and catch counts in the groundfish data shown here are not representative for the period of September 2022 to February 2024; see [Lagasse et al. (2024)](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41221618.pdf).
+\notesboxstart
+Only incidental Pacific salmon records from groundfish databases are shown; commercial catch is limited to incidental catch in groundfish fisheries. Salmon identification and catch counts are not representative for Sept. 2022–Feb. 2024; see [Lagasse et al. (2024)](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41221618.pdf). Other salmon data: [Pacific Region commercial salmon in-season catch estimates](https://open.canada.ca/data/dataset/7ac5fe02-308d-4fff-b805-80194f8ddeb4), [NuSEDS (New Salmon Escapement Database System)](https://open.canada.ca/data/en/dataset/c48669a3-045b-400d-b730-48aafe8c5ee6), [Salmon Space](https://www.pac.dfo-mpo.gc.ca/science/smon-space-espace/index-eng.html), and the [Pacific salmon outlook](https://www.pac.dfo-mpo.gc.ca/pacific-smon-pacifique/science/research-recherche/smon-outlook-perspective-eng.html).
+\notesboxend
+\begingroup
+\setlength{\textfloatsep}{0pt}
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/coho-salmon-1.png}
 \end{figure}
 \clearpage
+\endgroup
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/coho-salmon-2.png}
 \end{figure}
@@ -443,11 +463,16 @@ Only incidental Pacific salmon data from the groundfish databases are shown here
 Order: Salmoniformes, Family: Salmonidae,
 [FishBase](http://www.fishbase.org/summary/Oncorhynchus-nerka), 
 [WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=254569)\
-Only incidental Pacific salmon data from the groundfish databases are shown here; commercial catch is limited to incidental catch in groundfish fisheries. Consult the latest relevant CSAS reports for details on Pacific salmon data. For other salmon data, see the [Pacific Region commercial salmon fishery in-season catch estimates](https://open.canada.ca/data/dataset/7ac5fe02-308d-4fff-b805-80194f8ddeb4), [NuSEDS (New Salmon Escapement Database System)](https://open.canada.ca/data/en/dataset/c48669a3-045b-400d-b730-48aafe8c5ee6), and [Salmon Space](https://www.pac.dfo-mpo.gc.ca/science/smon-space-espace/index-eng.html). Salmon identification and catch counts in the groundfish data shown here are not representative for the period of September 2022 to February 2024; see [Lagasse et al. (2024)](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41221618.pdf).
+\notesboxstart
+Only incidental Pacific salmon records from groundfish databases are shown; commercial catch is limited to incidental catch in groundfish fisheries. Salmon identification and catch counts are not representative for Sept. 2022–Feb. 2024; see [Lagasse et al. (2024)](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41221618.pdf). Other salmon data: [Pacific Region commercial salmon in-season catch estimates](https://open.canada.ca/data/dataset/7ac5fe02-308d-4fff-b805-80194f8ddeb4), [NuSEDS (New Salmon Escapement Database System)](https://open.canada.ca/data/en/dataset/c48669a3-045b-400d-b730-48aafe8c5ee6), [Salmon Space](https://www.pac.dfo-mpo.gc.ca/science/smon-space-espace/index-eng.html), and the [Pacific salmon outlook](https://www.pac.dfo-mpo.gc.ca/pacific-smon-pacifique/science/research-recherche/smon-outlook-perspective-eng.html).
+\notesboxend
+\begingroup
+\setlength{\textfloatsep}{0pt}
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/sockeye-salmon-1.png}
 \end{figure}
 \clearpage
+\endgroup
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/sockeye-salmon-2.png}
 \end{figure}
@@ -462,11 +487,16 @@ Only incidental Pacific salmon data from the groundfish databases are shown here
 Order: Salmoniformes, Family: Salmonidae,
 [FishBase](http://www.fishbase.org/summary/Oncorhynchus-tshawytscha), 
 [WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=158075)\
-Only incidental Pacific salmon data from the groundfish databases are shown here; commercial catch is limited to incidental catch in groundfish fisheries. Consult the latest relevant CSAS reports for details on Pacific salmon data. For other salmon data, see the [Pacific Region commercial salmon fishery in-season catch estimates](https://open.canada.ca/data/dataset/7ac5fe02-308d-4fff-b805-80194f8ddeb4), [NuSEDS (New Salmon Escapement Database System)](https://open.canada.ca/data/en/dataset/c48669a3-045b-400d-b730-48aafe8c5ee6), and [Salmon Space](https://www.pac.dfo-mpo.gc.ca/science/smon-space-espace/index-eng.html). Salmon identification and catch counts in the groundfish data shown here are not representative for the period of September 2022 to February 2024; see [Lagasse et al. (2024)](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41221618.pdf).
+\notesboxstart
+Only incidental Pacific salmon records from groundfish databases are shown; commercial catch is limited to incidental catch in groundfish fisheries. Salmon identification and catch counts are not representative for Sept. 2022–Feb. 2024; see [Lagasse et al. (2024)](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41221618.pdf). Other salmon data: [Pacific Region commercial salmon in-season catch estimates](https://open.canada.ca/data/dataset/7ac5fe02-308d-4fff-b805-80194f8ddeb4), [NuSEDS (New Salmon Escapement Database System)](https://open.canada.ca/data/en/dataset/c48669a3-045b-400d-b730-48aafe8c5ee6), [Salmon Space](https://www.pac.dfo-mpo.gc.ca/science/smon-space-espace/index-eng.html), and the [Pacific salmon outlook](https://www.pac.dfo-mpo.gc.ca/pacific-smon-pacifique/science/research-recherche/smon-outlook-perspective-eng.html).
+\notesboxend
+\begingroup
+\setlength{\textfloatsep}{0pt}
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/chinook-salmon-1.png}
 \end{figure}
 \clearpage
+\endgroup
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/chinook-salmon-2.png}
 \end{figure}
@@ -562,16 +592,21 @@ Order: Gadiformes, Family: Merlucciidae,
 [FishBase](http://www.fishbase.org/summary/Merluccius-productus), 
 [WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=272458)\
 Last joint Canada-US stock assessment: @edwards2026hake\
+\notesboxstart
 Note that Pacific Hake undergoes a directed joint
       Canada-US coastwide
  acoustic survey and annual assessment, which are not
       included in this report. The most recent
  stock assessment
       should be consulted for details on stock status.
+\notesboxend
+\begingroup
+\setlength{\textfloatsep}{0pt}
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/pacific-hake-1.png}
 \end{figure}
 \clearpage
+\endgroup
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/pacific-hake-2.png}
 \end{figure}
@@ -1108,11 +1143,16 @@ Order: Perciformes, Family: Sebastidae,
 [WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274778)\
 Last Research Document: @starr2025silvergray\
 Last Science Advisory Report: @dfo2026silvergray\
+\notesboxstart
 In the 2025 assessment, it was recommended that if a 40% change in the 3-year running average of the coastwide geostatistical index or the coastwide commercial CPUE index relative to the 2024 value was observed, an early reassessment of Silvergray Rockfish should be brought forward for consideration. In 2025, this exceptional circumstance criterion was **not** met.
+\notesboxend
+\begingroup
+\setlength{\textfloatsep}{0pt}
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/silvergray-rockfish-1.png}
 \end{figure}
 \clearpage
+\endgroup
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/silvergray-rockfish-2.png}
 \end{figure}
@@ -1559,7 +1599,7 @@ Order: Perciformes, Family: Sebastidae,
 [WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274844)\
 Last Research Documents: @cox2020YEout, @haggarty2021yelloweyeinside\
 Last Science Advisory Reports: @dfo2020yelloweyeinside, @dfo2020yelloweyeoutside, @dfo2026yelloweye\
-Species at Risk Act Management Plan Series and Last Science Responses: @dfo2021yelloweye, @dfo2023yelloweye, @dfo2023yelloweyeMPs\
+Species at Risk Act Management Plan Series and Last Science Responses: @dfo2021yelloweye, @dfo2023yelloweye, @dfo2023yelloweyeMPs, @dfo2026yelloweyemp\
 COSEWIC Status Report: @cosewic2020yelloweye\
 COSEWIC Status: Threatened, SARA Status: Special Concern
 
@@ -1697,13 +1737,18 @@ Order: Perciformes, Family: Anoplopomatidae,
 [FishBase](http://www.fishbase.org/summary/Anoplopoma-fimbria), 
 [WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=159463)\
 Last Research Document: @johnson2024sablefish\
-Last Science Advisory Reports: @dfo2017sablefish, @dfo2023sablefishom\
+Last Science Advisory Reports: @dfo2023sablefishom, @dfo2026sablefish\
 Last Science Response: @dfo2025sablefish\
+\notesboxstart
 The annual sablefish trap survey is not included in this report. See @lacko2026 for the most recent summary of this survey. Commercial biological samples from a head-only sampling program that began in 2018 [@lacko2023] are not shown.
+\notesboxend
+\begingroup
+\setlength{\textfloatsep}{0pt}
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/sablefish-1.png}
 \end{figure}
 \clearpage
+\endgroup
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/sablefish-2.png}
 \end{figure}
@@ -2177,16 +2222,21 @@ Order: Pleuronectiformes, Family: Pleuronectidae,
 [FishBase](http://www.fishbase.org/summary/Hippoglossus-stenolepis), 
 [WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274290)\
 Most Recent Stock Assessment: @iphc2026\
+\notesboxstart
 Note that Pacific Halibut undergoes thorough assessment by the
       International Pacific
  Halibut Commission based on [the annual
       standardized setline survey](https://www.iphc.int/research/fishery-independent-monitoring/). The most
  recent [stock assessment](https://www.iphc.int/research/stock-assessment/)
       should be consulted for details on stock status, including the current FISS survey biomass index.
+\notesboxend
+\begingroup
+\setlength{\textfloatsep}{0pt}
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/pacific-halibut-1.png}
 \end{figure}
 \clearpage
+\endgroup
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/pacific-halibut-2.png}
 \end{figure}
@@ -2258,12 +2308,17 @@ Order: Pleuronectiformes, Family: Pleuronectidae,
 [FishBase](http://www.fishbase.org/summary/Microstomus-pacificus), 
 [WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274294)\
 Last Research Document: @fisch2025dover\
-Last Science Advisory Report: @dfo1999dover\
+Last Science Advisory Report: @dfo2026dover\
+\notesboxstart
 In the 2025 assessment, it was recommended that if a 50% change in the 3-year running average of the coastwide geostatistical index relative to the 2024 value was observed, an early reassessment of Dover Sole should be brought forward for consideration. In 2025, this exceptional circumstance criterion was **not** met.
+\notesboxend
+\begingroup
+\setlength{\textfloatsep}{0pt}
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/dover-sole-1.png}
 \end{figure}
 \clearpage
+\endgroup
 \begin{figure}[b!]
 \includegraphics[width=6.4in]{figure-pages/dover-sole-2.png}
 \end{figure}
