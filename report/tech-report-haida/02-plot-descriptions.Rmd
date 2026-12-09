@@ -90,7 +90,7 @@ a spatial model that includes depth and depth squared as predictors as well as
 spatial random effects [Appendix E in @anderson2019synopsis]. The colour scale
 is fourth-root transformed to render a visual pattern similar to a log
 transformation without overemphasizing differences close to zero. The colour
-scale ranges from zero to the highest value within each map, and dark grey 
+scale ranges from zero to the highest value within each map, and dark grey
 indicates regions where models could not be fit. The
 synoptic and HBLL maps show predicted biomass density throughout the survey
 domain. The IPHC map shows the raw unmodelled data for fixed station
@@ -158,21 +158,17 @@ gridExtra::grid.arrange(
 
 ## Commercial fishery catches
 
-(ref:catches-cap) Example commercial fishery catch plots for `r sp`. Catch from
-various gear types is indicated by colour shading. Catch is calculated as the
-summed weight of landings aggregated by year. Discards include reported discard
-weights from all fisheries combined; however, bottom trawl discards are
-considered less reliable prior to 100% observer coverage in 1996 and trap, hook
-and line, midwater trawl, and Strait of Georgia bottom trawl discards are less
-reliable prior to fisheries integration in 2006 and are therefore not included.
+(ref:catches-cap) Example commercial fishery catch plots for `r sp`.
+Catch from various gear types is indicated by colour shading.
+Catch is calculated as the summed weight of landings aggregated by year.
+Discards include reported discard weights from all fisheries combined; however, bottom trawl discards are considered less reliable prior to 100% observer coverage in 1996 and trap, hook and line, midwater trawl, and Strait of Georgia bottom trawl discards are less reliable prior to fisheries integration in 2006 and are therefore not included.
 Catch data prior to 1996 and 2006 are shaded grey to indicate they are considered less reliable than more recent data.
 Catch estimates from the bottom and midwater trawl fleets operating in outside waters are less certain before the introduction of an at-sea observer program in 1996.
 Similarly, catch estimates from non-trawl sectors (longline and trap) are less certain prior to the implementation of an at-sea electronic monitoring (EM) program in 2006.
 The at-sea observer program for the trawl fleet was discontinued in early 2020 due to COVID-19.
-Since then, the trawl fleet has been monitored using EM systems. 
+Since then, the trawl fleet has been monitored using EM systems.
 EM systems are supplemented by port-based biological sampling for some species.
-Management areas, as indicated in the top left corner of each panel, are shown
-in Figure \@ref(fig:management-map).
+Management areas, as indicated in the top left corner of each panel, are shown in Figure \@ref(fig:management-map).
 
 ```{r catches, fig.asp=1.3, fig.width=5, out.width="4in", warning=FALSE, fig.cap="(ref:catches-cap)"}
 g$catch + ggtitle(en2fr("Commercial catch", french)) + labs(y = paste(en2fr("Catch", french), " (t)"))
@@ -183,7 +179,7 @@ g$catch + ggtitle(en2fr("Commercial catch", french)) + labs(y = paste(en2fr("Cat
 ## Commercial bottom trawl catch per unit effort indices
 
 (ref:trawl-cpue-cap) Example commercial bottom trawl catch per unit effort (CPUE)
-trends, with effort as hours trawled, for `r sp`. Commercial CPUE has been 
+trends, with effort as hours trawled, for `r sp`. Commercial CPUE has been
 standardized with a spatiotemporal model and predicted for grid cells within `r roi`, indicated as "Whole area".
 The line and shaded region represent the mean and 95\% confidence interval.
 <!-- The dashed line represents an -->
@@ -210,16 +206,16 @@ g$cpue_index + ggtitle(en2fr("Commercial bottom trawl CPUE", french))
 
 (ref:cpue-maps-cap) Example commercial trawl and commercial hook-and-line
 catch-per-unit-effort maps for Pacific Cod (note this figure is **not**
-`r sp` because the hook-and-line panel is mostly blank for `r sp`). 
-The `r roi` polygon is outlined in black. 
-Lighter shading indicates higher levels of a geometric mean of catch perunit effort in a hexagonal cell. 
-The colour scale is fourth-root transformed to render a visual pattern similar to a log transformation without overemphasizing differences close to zero. 
-Cells are 7 km wide and are only shown in cases where there are at least 3 unique vessels in a given cell to meet privacy requirements. 
-For bottom trawl, catch per unit effort is calculated as the weight of catch (landings plus discards) divided by hours fished for all positive tows from the groundfish trawl sector. 
-Trawl data are shown from 2013 onwards after the trawl footprint was [ecosystem-based trawling boundaries were established; @wallace2015]. 
-Trawl data from 2007--2012 are indicated as outlined light grey hexagons to illustrate fishing prior to the frozen footprint. 
+`r sp` because the hook-and-line panel is mostly blank for `r sp`).
+The `r roi` polygon is outlined in black.
+Lighter shading indicates higher levels of a geometric mean of catch perunit effort in a hexagonal cell.
+The colour scale is fourth-root transformed to render a visual pattern similar to a log transformation without overemphasizing differences close to zero.
+Cells are 7 km wide and are only shown in cases where there are at least 3 unique vessels in a given cell to meet privacy requirements.
+For bottom trawl, catch per unit effort is calculated as the weight of catch (landings plus discards) divided by hours fished for all positive tows from the groundfish trawl sector.
+Trawl data are shown from 2013 onwards after the trawl footprint was [ecosystem-based trawling boundaries were established; @wallace2015].
+Trawl data from 2007--2012 are indicated as outlined light grey hexagons to illustrate fishing prior to the frozen footprint.
 For hook and line, catch per unit effort is shown as the number of fish recorded as landed or discarded per set.
-Hook-and-line data are shown from 2008 onwards. 
+Hook-and-line data are shown from 2008 onwards.
 Including as many years of data as possible reduces the number of discarded fishing events when implementing the 3-vessel privacy requirement. `r map_text`
 
 ```{r cpue-maps, fig.asp=1.37, fig.width=4.65, out.width="3.4in", fig.cap="(ref:cpue-maps-cap)"}
@@ -309,11 +305,11 @@ g$lengths +
 
 ## Age composition data
 
-(ref:ages-cap) Example age-frequency plot for `r sp` within `r roi`. 
-Female fish are shown as coloured (or black) circles and male fish are shown behind as light grey circles. 
+(ref:ages-cap) Example age-frequency plot for `r sp` within `r roi`.
+Female fish are shown as coloured (or black) circles and male fish are shown behind as light grey circles.
 The total number of fish aged for a given survey and year are indicated along the top of the panels. Diagonal lines are shown at five-year intervals to facilitate tracing cohorts through time.
 We plot the most recent 15 year window for which ageing data exist.
-See Figure \@ref(fig:survey-index) for survey abbreviations. 
+See Figure \@ref(fig:survey-index) for survey abbreviations.
 Ageing precision plots comparing precision of readings by two individuals ageing the fish are provided for all species for which age data exist in Appendix A in @anderson2019synopsis.
 
 ```{r ages, fig.width=9, fig.asp=0.68, warning=FALSE, fig.cap="(ref:ages-cap)"}
