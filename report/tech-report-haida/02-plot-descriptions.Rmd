@@ -52,15 +52,16 @@ surv_abbrev_text <- paste0(x$survey_abbrev, " = ", x$survey_series_desc, collaps
 
 (ref:survey-index-example) Example relative biomass index trends from trawl and longline surveys for `r sp`.
 Dots represent design-based mean estimates of relative biomass and vertical lines around the dots represent 95% bootstrap confidence intervals.
+Design-based indices are shown only for SYN WCHG (see Section \@ref(sec:report-structure), Report Structure).
 Time series with a solid trend line and shaded ribbon for 95% confidence intervals represent an index that has been standardized with a spatiotemporal model [see Appendix A in @synopsis2021data].
-Spatiotemporal-model-based indices are omitted for a survey-species combination if fewer than 5% of sets contained the species or if no models converged.
-'Mean CV' is the mean of the annual coefficients of variation (CVs), and 'Mean $+$ve sets' indicates the ratio of the mean number (across the years) of sets that captured the species of interest to the mean number of sets.
+These indices are omitted for a survey-species combination if fewer than 5% of sets contained the species or if no models converged.
+'Mean CV' is the mean of the annual coefficients of variation (CVs), and 'Mean $+$ve sets' indicates the ratio of the mean number (across the years) of sets that captured the species to the mean number of sets.
 All vertical axes are scaled between zero and the maximum upper confidence interval value for that survey.
 When both types of indices are shown, they are scaled to have the same geometric mean and the axes are set to encompass the model-based confidence intervals.
 <!--For the SMMS WCVI, years before 2003 are shaded grey to indicate that catches are considered less reliable than modern data.
 -->
-For the HBLL OUT and IPHC FISS, the values are abundance rather than biomass.
-Indices for SYN WCVI, HBLL INS N/S, OTHER HS MSA, and SMMS WCVI are not shown because they do not overlap with `r roi`.
+For HBLL OUT and IPHC FISS, values are abundance rather than biomass.
+Indices for SYN WCVI, HBLL INS N/S, and SMMS WCVI (no overlap with `r roi`) and MSA HS (design-based only) are not shown.
 Survey abbreviations: SYN = Synoptic Bottom Trawl (WCHG = West Coast Haida Gwaii, HS = Hecate Strait, QCS = Queen Charlotte Sound, WCVI = West Coast Vancouver Island); HBLL = Hard Bottom Longline (OUT N/S = Outside North/South, INS N/S = Inside North/South); IPHC FISS = International Pacific Halibut Commission Fishery-Independent Setline Survey; MSA HS = Hecate Strait Multispecies Assemblage Bottom Trawl; SMMS WCVI = West Coast Vancouver Island Small-mesh Multispecies Bottom Trawl.
 <!--`r surv_abbrev_text`.-->
 Also included are survey-wide indices for SYN WCHG/HS/QCS/WCVI and HBLL OUT N/S that show the trends within `r roi`.
@@ -103,7 +104,7 @@ for the entire coast for the indicated years; for the IPHC data the units are
 fish per effective skate, where an effective skate represents 100 circle hooks
 with 18-foot spacing [Appendix G in @anderson2019synopsis]. `r map_text`
 
-```{r survey-maps, warning=FALSE, message=FALSE, fig.asp=1.13, fig.width=6, out.width="3.7in", fig.cap="(ref:survey-maps-cap)", fit.pos="H"}
+```{r survey-maps, warning=FALSE, message=FALSE, fig.asp=1.13, fig.width=6, out.width="3.7in", fig.cap="(ref:survey-maps-cap)", fig.pos="H"}
 trans <- "fourth_root_power"
 units_transformation <- (1000 * 1000) / 1000
 breaks <- c(0.002, 0.05, 0.3)
@@ -159,18 +160,17 @@ gridExtra::grid.arrange(
 ## Commercial fishery catches
 
 (ref:catches-cap) Example commercial fishery catch plots for `r sp`.
-Catch from various gear types is indicated by colour shading.
-Catch is calculated as the summed weight of landings aggregated by year.
-Discards include reported discard weights from all fisheries combined; however, bottom trawl discards are considered less reliable prior to 100% observer coverage in 1996 and trap, hook and line, midwater trawl, and Strait of Georgia bottom trawl discards are less reliable prior to fisheries integration in 2006 and are therefore not included.
-Catch data prior to 1996 and 2006 are shaded grey to indicate they are considered less reliable than more recent data.
-Catch estimates from the bottom and midwater trawl fleets operating in outside waters are less certain before the introduction of an at-sea observer program in 1996.
-Similarly, catch estimates from non-trawl sectors (longline and trap) are less certain prior to the implementation of an at-sea electronic monitoring (EM) program in 2006.
-The at-sea observer program for the trawl fleet was discontinued in early 2020 due to COVID-19.
-Since then, the trawl fleet has been monitored using EM systems.
-EM systems are supplemented by port-based biological sampling for some species.
+Catch is calculated as the summed weight of landings aggregated by year, with gear types indicated by colour.
+Grey shading indicates catch data that are considered less certain: catch from the bottom and midwater trawl fleets operating in outside waters before 100% at-sea observer coverage was introduced in 1996, and catch from non-trawl sectors (hook and line, and trap) before 100% at-sea electronic monitoring (EM) was introduced with groundfish fisheries integration in 2006.
+Discards include reported discard weights from all fisheries combined.
+Discards are not included before 1996 for bottom trawl and before 2006 for trap, hook and line, and midwater trawl, because they are considered less reliable before these dates.
+Catch prior to 2006 is not shown because those records lack the location information needed to assign catch to `r roi`; the grey shading is retained for consistency with the coastwide report.
+The at-sea observer program for the trawl fleet was discontinued in early 2020 due to COVID-19 and replaced by EM, supplemented by port-based biological sampling for some species.
 Management areas, as indicated in the top left corner of each panel, are shown in Figure \@ref(fig:management-map).
+This figure only includes catch from Canadian fleets; catch from foreign fleets fishing in Canadian waters prior to the establishment of the Exclusive Economic Zone (EEZ) is not represented.
 
-```{r catches, fig.asp=1.3, fig.width=5, out.width="4in", warning=FALSE, fig.cap="(ref:catches-cap)"}
+
+```{r catches, fig.asp=1.3, fig.width=5, out.width="4in", warning=FALSE, fig.cap="(ref:catches-cap)", fig.pos="H"}
 g$catch + ggtitle(en2fr("Commercial catch", french)) + labs(y = paste(en2fr("Catch", french), " (t)"))
 ```
 
@@ -208,11 +208,11 @@ g$cpue_index + ggtitle(en2fr("Commercial bottom trawl CPUE", french))
 catch-per-unit-effort maps for Pacific Cod (note this figure is **not**
 `r sp` because the hook-and-line panel is mostly blank for `r sp`).
 The `r roi` polygon is outlined in black.
-Lighter shading indicates higher levels of a geometric mean of catch perunit effort in a hexagonal cell.
+Lighter shading indicates higher levels of a geometric mean of catch per unit effort in a hexagonal cell.
 The colour scale is fourth-root transformed to render a visual pattern similar to a log transformation without overemphasizing differences close to zero.
 Cells are 7 km wide and are only shown in cases where there are at least 3 unique vessels in a given cell to meet privacy requirements.
 For bottom trawl, catch per unit effort is calculated as the weight of catch (landings plus discards) divided by hours fished for all positive tows from the groundfish trawl sector.
-Trawl data are shown from 2013 onwards after the trawl footprint was [ecosystem-based trawling boundaries were established; @wallace2015].
+Trawl data are shown from 2013 onwards after the trawl footprint was established [@wallace2015].
 Trawl data from 2007--2012 are indicated as outlined light grey hexagons to illustrate fishing prior to the frozen footprint.
 For hook and line, catch per unit effort is shown as the number of fish recorded as landed or discarded per set.
 Hook-and-line data are shown from 2008 onwards.
@@ -278,7 +278,7 @@ gridExtra::grid.arrange(
 
 ## Available biological samples {#sec:bio-samples}
 
-(ref:samples-cap) Example specimen-availability plot for `r sp` within `r roi`. Shown are the number of available fish specimens collected within `r roi` that have had their length measured, have been weighed, had their maturity assessed, had their age assessed, and for which ageing structures are available for ageing. Data are shown across all surveys (not just surveys shown elsewhere in the synopsis; top panel) and across all commercial fleets (bottom panel). Blank panels indicate year-measurement combinations without any data. Shading of these cells reflects the relative number of specimens available with the actual number of specimens indicated in the cells to the nearest round number.
+(ref:samples-cap) Example specimen-availability plot for `r sp` within `r roi`. Shown are the number of available fish specimens collected within `r roi` that have had their length measured, have been weighed, had their maturity assessed, had their age assessed, and for which ageing structures are available for ageing. Data are shown across all surveys (not just surveys shown elsewhere in the synopsis; top panel) and across all commercial fleets (bottom panel). Blank cells indicate year-measurement combinations without any data. Shading of these cells reflects the relative number of specimens available with the actual number of specimens indicated in the cells to the nearest round number.
 
 ```{r samples, warning=FALSE, fig.asp=0.5, fig.width=7, out.width="5.2in", fig.cap="(ref:samples-cap)"}
 gridExtra::grid.arrange(
