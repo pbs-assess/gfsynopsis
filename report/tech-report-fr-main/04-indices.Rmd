@@ -16,7 +16,7 @@ spp_table <- .spp %>%
   mutate(species_common_name = gsub("North Pacific Spiny Dogfish", 
     "Pacific Spiny Dogfish", species_common_name)) |>
   mutate(species_common_name = gsub("Popeye", 
-    "Popeye grenadier", species_common_name))
+    "Popeye Grenadier", species_common_name))
 
 spp_table %>% arrange(species_common_name) %>%
   select(species_common_name, species_science_name, section) %>%

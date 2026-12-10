@@ -34,7 +34,7 @@ species_page_data <- function(x, spp, french = FALSE, ext = "png") {
     title <- "Pacific Spiny Dogfish"
   }
   if (identical(title, "Popeye")) {
-    title <- "Popeye grenadier"
+    title <- "Popeye Grenadier"
   }
 
   scientific_name <- field("species_science_name")

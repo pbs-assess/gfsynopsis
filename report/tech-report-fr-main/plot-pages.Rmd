@@ -761,7 +761,7 @@ Order: Perciformes, Family: Zoarcidae,
 
 \clearpage
 
-## Popeye grenadier {#sec:popeye}
+## Popeye Grenadier {#sec:popeye}
 
 \emph{Coryphaenoides cinereus} (250)\
 Order: Gadiformes, Family: Macrouridae,

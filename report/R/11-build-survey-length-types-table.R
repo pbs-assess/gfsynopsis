@@ -60,7 +60,12 @@ length_type_table <- survey_samples |>
     Species = species_common_name,
     `Length type` = length_type
   ) |>
-  mutate(Species = stringr::str_to_title(Species))
+  mutate(Species = stringr::str_to_title(Species)) |>
+  mutate(Species = dplyr::case_when(
+    Species == "Popeye" ~ "Popeye Grenadier",
+    Species == "North Pacific Spiny Dogfish" ~ "Pacific Spiny Dogfish",
+    .default = Species
+  ))
 
 # Species without usable length samples in a report survey have no row. This
 # avoids reporting a length type based solely on a survey that is not plotted.
