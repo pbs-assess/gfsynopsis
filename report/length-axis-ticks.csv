@@ -12,15 +12,15 @@ abyssal skate,054,NA,NA
 broad skate,055,NA,NA
 big skate,056,NA,NA
 roughtail skate,057,"seq(20, 130, 40)",NA
-sandpaper skate,058,NA,NA
-longnose skate,059,NA,NA
+sandpaper skate,058,"seq(25, 100, 25)","c('25', '50', '75', '')"
+longnose skate,059,"seq(40, 160, 40)","c('40', '80', '120', '')"
 alaska skate,061,NA,NA
 spotted ratfish,066,NA,NA
 whitebait smelt,138,NA,NA
 pacific flatnose,220,"seq(10, 50, 10)","c('', seq(20, 50, 10))"
 pacific cod,222,NA,NA
 pacific hake,225,NA,NA
-pacific tomcod,226,"seq(10, 30, 5)","c('', seq(15, 30, 5))"
+pacific tomcod,226,"seq(15, 30, 5)","c('15', '20', '25', '')"
 walleye pollock,228,NA,NA
 bigfin eelpout,233,NA,NA
 twoline eelpout,235,NA,NA
@@ -28,9 +28,9 @@ shortfin eelpout,242,NA,NA
 black eelpout,243,NA,NA
 wattled eelpout,244,NA,NA
 blackbelly eelpout,245,"seq(10, 30, 5)","c('', seq(15, 30, 5))"
-pacific grenadier,251,"seq(0,30,10)","c(seq(0,20,10),'')"
+pacific grenadier,251,"seq(20, 60, 20)","seq(20, 60, 20)"
 threadfin grenadier,254,NA,NA
-giant grenadier,256,"seq(0, 60, 10)","c('',seq(10,60,10))"
+giant grenadier,256,"seq(60, 120, 30)",NA
 california grenadier,257,NA,NA
 shiner perch,304,NA,NA
 pearly prickleback,331,NA,NA
@@ -44,40 +44,40 @@ pacific sand lance,361,NA,NA
 ragfish,386,NA,NA
 rougheye/blackspotted rockfish complex,394,NA,NA
 pacific ocean perch,396,NA,NA
-aurora rockfish,400,NA,NA
+aurora rockfish,400,"seq(20, 40, 10)",NA
 redbanded rockfish,401,NA,NA
 shortraker rockfish,403,"seq(20, 100, 20)","c('', seq(40, 100, 20))"
-silvergray rockfish,405,NA,NA
+silvergray rockfish,405,"seq(20, 60, 20)","c('', seq(40, 60, 20))"
 copper rockfish,407,"seq(10, 60, 10)","c('', seq(20, 60, 10))"
-dusky rockfish,409,"seq(40, 50, 5)","c('', seq(45, 50, 5))"
+dusky rockfish,409,"seq(40, 50, 5)","seq(40, 50, 5)"
 darkblotched rockfish,410,NA,NA
-splitnose rockfish,412,NA,NA
-greenstriped rockfish,414,NA,NA
+splitnose rockfish,412,"seq(10, 40, 10)","c('10', '20', '30', '')"
+greenstriped rockfish,414,"seq(10, 40, 10)","c('10', '20', '30', '')"
 puget sound rockfish,415,"seq(9, 21, 3)","c('', seq(12, 21, 3))"
-widow rockfish,417,NA,NA
+widow rockfish,417,"seq(20, 60, 20)",NA
 yellowtail rockfish,418,"seq(10, 60, 20)","seq(10, 60, 20)"
 chilipepper,420,NA,NA
 rosethorn rockfish,421,NA,NA
 quillback rockfish,424,"seq(10, 50, 10)","c('', seq(20, 50, 10))"
-black rockfish,426,NA,NA
+black rockfish,426,"seq(40, 60, 10)",NA
 blackgill rockfish,427,NA,NA
-vermilion rockfish,428,NA,NA
+vermilion rockfish,428,"seq(40, 60, 10)",NA
 deacon rockfish,429,NA,NA
-china rockfish,431,NA,NA
+china rockfish,431,"seq(25, 35, 5)",NA
 tiger rockfish,433,NA,NA
-bocaccio,435,NA,NA
+bocaccio,435,"seq(40, 80, 20)",NA
 canary rockfish,437,NA,NA
 redstripe rockfish,439,NA,NA
 yellowmouth rockfish,440,NA,NA
-yelloweye rockfish,442,NA,NA
+yelloweye rockfish,442,"seq(30, 70, 20)",NA
 stripetail rockfish,444,NA,NA
 harlequin rockfish,446,"seq(10, 35, 5)","c('', seq(15, 35, 5))"
 pygmy rockfish,448,NA,NA
-sharpchin rockfish,450,NA,NA
+sharpchin rockfish,450,"seq(10, 40, 10)","c('10', '20', '30', '')"
 shortspine thornyhead,451,NA,NA
 longspine thornyhead,453,NA,NA
-sablefish,455,NA,NA
-kelp greenling,461,NA,NA
+sablefish,455,"seq(40, 100, 20)","c('40', '60', '80', '')"
+kelp greenling,461,"seq(20, 40, 10)",NA
 whitespotted greenling,466,NA,NA
 lingcod,467,"seq(25, 125, 25)","c('25', '50', '75', '100', '')"
 spinyhead sculpin,497,NA,NA
@@ -100,20 +100,20 @@ pacific sanddab,596,NA,NA
 arrowtooth flounder,602,NA,NA
 deepsea sole,605,"seq(20, 45, 5)","c('', seq(25, 45, 5))"
 petrale sole,607,NA,NA
-rex sole,610,NA,NA
+rex sole,610,"seq(10, 50, 10)","c('10', '20', '30', '40', '')"
 flathead sole,612,NA,NA
 pacific halibut,614,NA,NA
 butter sole,619,"seq(10, 40, 10)","c('', seq(20, 40, 10))"
 southern rock sole,621,NA,NA
-slender sole,625,NA,NA
+slender sole,625,"seq(10, 30, 10)",NA
 dover sole,626,"seq(0, 60, 20)","c('', seq(20, 60, 20))"
 english sole,628,NA,NA
 starry flounder,631,NA,NA
 c-o sole,633,NA,NA
 curlfin sole,635,NA,NA
-sand sole,636,NA,NA
+sand sole,636,"seq(10, 50, 10)","c('10', '20', '30', '40', '')"
 shortbelly rockfish,423,NA,NA
-popeye,250,"seq(0, 16, 4)","c('', seq(4, 16, 4))"
+popeye,250,NA,NA
 eulachon,148,"seq(6, 20, 4)","seq(6, 20, 4)"
 american shad,095,NA,NA
 pacific herring,096,"seq(16, 26, 2)","c(seq(16,24,2),'')"
