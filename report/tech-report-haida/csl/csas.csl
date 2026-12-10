@@ -162,6 +162,14 @@
   </macro>
   <macro name="locators">
     <choose>
+      <if type="report">
+        <group delimiter=" ">
+          <text variable="collection-title"/>
+          <text variable="number"/>
+        </group>
+        <text value="."/>
+        <text variable="page" prefix=" "/>
+      </if>
       <if type="article-journal article-magazine article-newspaper" match="any">
         <text variable="container-title" form="short"/>
         <group prefix=" ">
@@ -170,7 +178,7 @@
         </group>
         <text variable="page" prefix=": "/>
       </if>
-      <else-if type="bill book chapter graphic legal_case legislation motion_picture paper-conference report song" match="any">
+      <else-if type="bill book chapter graphic legal_case legislation motion_picture paper-conference song" match="any">
         <group delimiter=". ">
           <group delimiter=" ">
             <text term="in" font-style="italic" text-case="capitalize-first"/>
@@ -191,13 +199,21 @@
       <text variable="locator" prefix=" "/>
     </group>
   </macro>
+  <macro name="author-count">
+    <names variable="author">
+      <name form="count"/>
+      <substitute>
+        <names variable="editor"/>
+      </substitute>
+    </names>
+  </macro>
   <citation et-al-min="3" et-al-use-first="1" disambiguate-add-year-suffix="true" collapse="year">
     <sort>
       <key variable="issued"/>
       <key macro="author"/>
     </sort>
     <layout prefix="(" suffix=")" delimiter="; ">
-      <group delimiter=" ">
+      <group delimiter="&#160;"> <!-- Non-breaking space -->
         <text macro="author-short"/>
         <text macro="issued-year"/>
         <text macro="citation-locator"/>
@@ -206,9 +222,11 @@
   </citation>
   <bibliography hanging-indent="true" entry-spacing="0">
     <sort>
-      <key macro="author"/>
+      <key macro="author" names-min="1" names-use-first="1"/>
+      <key macro="author-count" names-min="3" names-use-first="3"/>
+      <key macro="author" names-min="3" names-use-first="1"/>
       <key variable="issued"/>
-      <key macro="citation-locator"/>
+      <key variable="title"/>
     </sort>
     <layout suffix=".">
       <group delimiter=". ">
