@@ -53,7 +53,7 @@ if (return_data) {
   for (i in which(!missing_export)) {
     cat(
       crayon::green(clisymbols::symbol$tick),
-      "Data export for", spp$species_common_name[i], "already exists\n"
+      "Data export for", spp$species_common_name[i], "already exists (skipping)\n"
     )
   }
   to_build <- which(missing_export)
