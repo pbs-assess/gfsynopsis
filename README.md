@@ -1,5 +1,13 @@
 ## A reproducible data synopsis report for over 100 species of British Columbia groundfish
 
+## Continuously updated unofficial website:
+
+**<https://gfsynopsis.ca>**
+
+### Technical Report (data up to 2025):
+
+**[English](https://doi.org/10.60825/hs28-4z25)**
+
 ### Technical Report (data up to 2024):
 
 **[English](https://doi.org/10.60825/h406-v638)** | **[French](https://doi.org/10.60825/2b8n-my73)**
